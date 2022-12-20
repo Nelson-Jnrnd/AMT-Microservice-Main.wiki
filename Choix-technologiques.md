@@ -13,7 +13,9 @@ Nous avons utilisé **Jackson** comme bibliothèque de traitement de données JS
 Maven est un outil dont nous sommes habitués et nous avons donc décider de l'utiliser pour la production de notre logiciel. Nous l'utilisons pour importer les dépendances nécessaires, ainsi que pour une série d'action qu'il propose comme install, build et run que nous avons besoin. 
 
 # Version Java
-Nous avons développé l'application en utilisant la version 11.0.14 de Java, il s'agit de la version utilisée par Maven sur nos machines.
+Nous avons développé l'application en utilisant la version 17 de Java.
+
+# Version SDK AWS
 Pour le SDK Java Aws, nous utilisons la version [2.18.21](https://mvnrepository.com/artifact/software.amazon.awssdk/acm/2.18.21) car il s'agit de la version la plus récente.
 
 # JUnit
